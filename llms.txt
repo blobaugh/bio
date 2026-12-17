@@ -1,0 +1,17 @@
+# Ben Lobaugh
+
+> Public reference material about Ben Lobaugh for AI agents and people: writing style guide, and over time a bio, positions, and approved stories. Start with AGENTS.md.
+
+Ben Lobaugh is an engineering leader who writes about AI adoption, engineering leadership, and building with AI at https://ben.lobaugh.net.
+
+## Start here
+
+- [AGENTS.md](https://raw.githubusercontent.com/blobaugh/bio/main/AGENTS.md): what is in this repository and how agents should use it
+
+## Writing
+
+- [Writing style guide](https://raw.githubusercontent.com/blobaugh/bio/main/style/writing-style-guide.md): how to write as Ben, with hard rules, writing modes, voice samples, and a self-check
+
+## Optional
+
+- [CHANGELOG](https://raw.githubusercontent.com/blobaugh/bio/main/CHANGELOG.md): dated notes on what changed
