@@ -1,4 +1,4 @@
-# bio
+# Ben Lobaugh's Biography
 
 Public reference material about Ben Lobaugh for AI agents and people.
 
